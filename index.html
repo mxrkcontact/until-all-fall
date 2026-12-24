@@ -7,17 +7,26 @@
   <meta name="mobile-web-app-capable" content="yes" />
   <meta name="theme-color" content="#0d0b0a" />
   <title>Until All Fall</title>
-  <script type="module" crossorigin src="./assets/index-G0MynEir.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-Dcr4q7g5.css">
+  <link rel="icon" href="./icon/favicon.ico" sizes="48x48" />
+  <link rel="icon" type="image/png" sizes="32x32" href="./icon/tab-32.png" />
+  <link rel="icon" type="image/png" sizes="96x96" href="./icon/tab-96.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="./icon/apple-touch-icon.png" />
+  <link rel="manifest" href="./icon/spiel.webmanifest" />
+  <meta name="apple-mobile-web-app-title" content="Until All Fall" />
+  <script type="module" crossorigin src="./assets/index-BBVZ_ing.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-jYvvmF4o.css">
 </head>
 <body>
   <canvas id="bild"></canvas>
   <div id="anzeige"></div>
   <div id="steuerung">
     <div id="stick"><i></i></div>
-    <button id="t-schlag" class="taste gross" aria-label="Schlag">Schlag</button>
-    <button id="t-faehigkeit" class="taste" aria-label="Fähigkeit">Kraft</button>
-    <button id="t-sprung" class="taste" aria-label="Sprung">Sprung</button>
+    <button id="t-schlag" class="taste gross"><span>Schlag</span></button>
+    <button id="t-faehigkeit" class="taste"><span>Kraft</span></button>
+    <button id="t-sprung" class="taste"><span>Sprung</span></button>
+    <button id="t-wurf" class="taste ohne"><span>Werfen</span></button>
+    <button id="t-zuend" class="taste ohne"><span>Zünden</span></button>
+    <button id="t-bau" class="taste ohne"><span>Bauen</span></button>
   </div>
   <div id="laden">Lädt …</div>
 </body>
