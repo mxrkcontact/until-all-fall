@@ -13,29 +13,31 @@
   <link rel="apple-touch-icon" sizes="180x180" href="./icon/apple-touch-icon.png" />
   <link rel="manifest" href="./icon/spiel.webmanifest" />
   <meta name="apple-mobile-web-app-title" content="Until All Fall" />
-  <script type="module" crossorigin src="./assets/index-oeprfRjh.js"></script>
-  <link rel="modulepreload" crossorigin href="./assets/three.core-EqbpVK2V.js">
-  <link rel="modulepreload" crossorigin href="./assets/three.module-fRVgaxVw.js">
+  <script type="module" crossorigin src="./assets/index-BwEk0brO.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/three.core-DIH64Hm0.js">
+  <link rel="modulepreload" crossorigin href="./assets/three.module-D5kdKicR.js">
   <link rel="modulepreload" crossorigin href="./assets/karte-DHC9CC4v.js">
   <link rel="modulepreload" crossorigin href="./assets/klassen-C4yjQwAJ.js">
   <link rel="modulepreload" crossorigin href="./assets/waffen-Ct6H8TdC.js">
-  <link rel="modulepreload" crossorigin href="./assets/bewegungen-DPFaFFMc.js">
+  <link rel="modulepreload" crossorigin href="./assets/bewegungen-DFxYpg28.js">
   <link rel="modulepreload" crossorigin href="./assets/preload-helper-R788qrqa.js">
-  <link rel="modulepreload" crossorigin href="./assets/laden-zeichen-Ba1XkSID.js">
-  <link rel="stylesheet" crossorigin href="./assets/index-02wxR5sj.css">
+  <link rel="modulepreload" crossorigin href="./assets/laden-zeichen-DndTHZO7.js">
+  <link rel="stylesheet" crossorigin href="./assets/index-DfmyH0w8.css">
 </head>
 <body>
   <canvas id="bild"></canvas>
   <div id="anzeige"></div>
   <div id="steuerung">
     <div id="stick"><i></i></div>
-    <button id="t-schlag" class="taste gross"><span>Schlag</span></button>
-    <button id="t-faehigkeit" class="taste"><span>Kraft</span></button>
-    <button id="t-sprung" class="taste"><span>Sprung</span></button>
-    <button id="t-wurf" class="taste ohne"><span>Werfen</span></button>
-    <button id="t-zuend" class="taste ohne"><span>Zünden</span></button>
-    <button id="t-bau" class="taste ohne"><span>Bauen</span></button>
-    <button id="t-waffe" class="taste ohne"><span>Waffe</span></button>
+    <button id="t-links" class="taste lang ohne"><b></b><span>Zielschuss</span><svg class="hof" viewBox="-50 -50 100 100" aria-hidden="true"><circle r="48"/><path d="m-4-40.500 4-4 4 4"/><path d="m-4-40.500 4-4 4 4" transform="rotate(60)"/><path d="m-4-40.500 4-4 4 4" transform="rotate(120)"/><path d="m-4-40.500 4-4 4 4" transform="rotate(180)"/><path d="m-4-40.500 4-4 4 4" transform="rotate(240)"/><path d="m-4-40.500 4-4 4 4" transform="rotate(300)"/></svg></button>
+    <button id="t-schlag" class="taste"><b></b><span>Schlag</span></button>
+    <button id="t-faehigkeit" class="taste"><b></b><span>Kraft</span></button>
+    <button id="t-sprung" class="taste"><b></b><span>Sprung</span></button>
+    <button id="t-zuend" class="taste ohne"><b></b><span>Mine</span></button>
+    <button id="t-wurf" class="taste ohne"><b></b><span>Teleport</span></button>
+    <button id="t-bau" class="taste ohne"><b></b><span>Bauen</span></button>
+    <button id="t-waffe" class="taste ohne"><b></b><span>Waffe</span></button>
+    <div id="t-weg" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></svg>Abbrechen</div>
   </div>
   <div id="laden">Lädt …</div>
 </body>

@@ -1,1 +1,0 @@
-export{t as HIMMEL_GLSL}from"./stoff-DXjISBrE.js";
