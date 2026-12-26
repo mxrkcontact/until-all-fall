@@ -1,0 +1,1 @@
+import{t as e}from"./klippenburg-a0G233KZ.js";import{t}from"./maerchenbuch-leicht-DwB_wu5v.js";var n={id:`maerchenbuch-duester`,kannHoehen:!0,erstelle:(n,r=e)=>t(n,r,`duester`)};export{n as default};
