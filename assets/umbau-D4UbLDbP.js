@@ -1,0 +1,1 @@
+import{i as e}from"./grossburg-DB4JOl6E.js";function t(t,...n){let r=n.map(t=>e(...t)),i=(e,t)=>Math.abs(e.x-t.x)+Math.abs(e.z-t.z)+Math.abs(e.b-t.b)+Math.abs(e.t-t.t)<.001;return r.forEach((e,r)=>{if(!t.some(t=>i(t,e)))throw Error(`Umbau: Stück ${n[r].join(`/`)} fehlt in der Vorlage`)}),t.filter(e=>!r.some(t=>i(e,t)))}export{t};

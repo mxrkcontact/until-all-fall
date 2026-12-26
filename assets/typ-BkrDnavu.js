@@ -1,0 +1,1 @@
+function e(e,t,n,r,i){let a=e?.schleife;if(a&&i>r.treffer){let e=t+i-r.treffer;return e<=a[1]?e:a[0]+(e-a[0])%(a[1]-a[0])}return function(e,t,n,r){return r<=n.treffer?r*e/n.treffer:e+(r-n.treffer)*(t-e)/(n.dauer-n.treffer)}(t,n,r,i)}var t=(e,t)=>!!e&&t>=e[0]&&t<e[1];export{e as n,t};

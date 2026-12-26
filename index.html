@@ -13,17 +13,26 @@
   <link rel="apple-touch-icon" sizes="180x180" href="./icon/apple-touch-icon.png" />
   <link rel="manifest" href="./icon/spiel.webmanifest" />
   <meta name="apple-mobile-web-app-title" content="Until All Fall" />
-  <script type="module" crossorigin src="./assets/index-Dvizhi1m.js"></script>
-  <link rel="modulepreload" crossorigin href="./assets/three.core-DIH64Hm0.js">
-  <link rel="modulepreload" crossorigin href="./assets/three.module-D5kdKicR.js">
-  <link rel="modulepreload" crossorigin href="./assets/karte-DHC9CC4v.js">
-  <link rel="modulepreload" crossorigin href="./assets/klassen-C4yjQwAJ.js">
+  <link rel="preload" as="image" type="image/webp" href="./anzeige/quer.webp" media="(orientation: portrait)" />
+  <script type="module" crossorigin src="./assets/index-qCKXHdoB.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/monster-zeiten-Dm3gwtUW.js">
   <link rel="modulepreload" crossorigin href="./assets/waffen-DyQRI5o4.js">
-  <link rel="modulepreload" crossorigin href="./assets/bewegungen-B-7t46sx.js">
+  <link rel="modulepreload" crossorigin href="./assets/kampf-WHIeLJ4H.js">
+  <link rel="modulepreload" crossorigin href="./assets/three.core-CYhj1DEn.js">
+  <link rel="modulepreload" crossorigin href="./assets/three.module-CdRUpG0d.js">
+  <link rel="modulepreload" crossorigin href="./assets/karte-DHC9CC4v.js">
+  <link rel="modulepreload" crossorigin href="./assets/klippenburg-a0G233KZ.js">
+  <link rel="modulepreload" crossorigin href="./assets/klassen-C4yjQwAJ.js">
+  <link rel="modulepreload" crossorigin href="./assets/wahl-BEGspKFT.js">
+  <link rel="modulepreload" crossorigin href="./assets/bewegungen-OJdrib9G.js">
+  <link rel="modulepreload" crossorigin href="./assets/wesen-werte-CrSLDok6.js">
+  <link rel="modulepreload" crossorigin href="./assets/werte-ibsZq2M_.js">
+  <link rel="modulepreload" crossorigin href="./assets/runde-DNqljSEt.js">
   <link rel="modulepreload" crossorigin href="./assets/preload-helper-R788qrqa.js">
-  <link rel="modulepreload" crossorigin href="./assets/laden-zeichen-GyA1yFWX.js">
-  <link rel="modulepreload" crossorigin href="./assets/tempo-DEbEoCAb.js">
-  <link rel="stylesheet" crossorigin href="./assets/index-C5hLCi78.css">
+  <link rel="modulepreload" crossorigin href="./assets/laden-zeichen-2VdhTzeC.js">
+  <link rel="modulepreload" crossorigin href="./assets/licht-CkayuQkV.js">
+  <link rel="modulepreload" crossorigin href="./assets/tempo-BEK4uwbi.js">
+  <link rel="stylesheet" crossorigin href="./assets/index-DLvVhEG3.css">
 </head>
 <body>
   <canvas id="bild"></canvas>
@@ -41,5 +50,12 @@
     <div id="t-weg" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></svg>Abbrechen</div>
   </div>
   <div id="laden">Lädt …</div>
+  <!-- Nur hochkant zu sehen, siehe stil.css und src/anzeige/quer.ts -->
+  <div id="hochkant" role="status">
+    <svg viewBox="0 0 120 120" aria-hidden="true"><g class="dreht"><rect x="38" y="19" width="44" height="82" rx="8"/><path d="M55 27h10"/><path d="M53 93h14"/></g><path class="weg" d="M92 14a56 56 0 0 1 23 36"/><path class="weg" d="m106 44 9.500 7.500 6-10.500"/><path class="weg" d="M28 106A56 56 0 0 1 5 70"/><path class="weg" d="M14 76 4.500 68.500l-6 10.500"/></svg>
+    <b>Bitte quer halten</b>
+    <span class="am-handy">Dreht sich nichts? Schalte die Drehsperre aus.</span>
+    <span class="am-laptop">Zieh das Fenster breiter.</span>
+  </div>
 </body>
 </html>

@@ -1,0 +1,1 @@
+function e(e,t,n){if(n.gross=n.lang=1,!e?.length)return n;let r=0;for(;r<e.length&&e[r][0]<t;)r++;let i=e[r-1]??[0,1,1],a=e[r]??[i[0]+.12,1,1],o=Math.min(1,Math.max(0,(t-i[0])/(a[0]-i[0]||1))),s=o*o*(3-2*o);return n.gross=i[1]+(a[1]-i[1])*s,n.lang=(i[2]??1)+((a[2]??1)-(i[2]??1))*s,n}export{e as t};
