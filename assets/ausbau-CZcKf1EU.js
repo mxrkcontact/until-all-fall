@@ -1,0 +1,1 @@
+var e=(typeof location>`u`?void 0:new URLSearchParams(location.search))?.get(`stil`),t={an:(!e||e===`goldstunde`)&&!0},n={schaden:.8},r=e=>e===`cartoon`||e===void 0&&t.an;export{n,r,t};
