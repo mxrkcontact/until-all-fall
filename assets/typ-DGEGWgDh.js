@@ -1,0 +1,1 @@
+var e=(e,t,n=0,r=0)=>{let i=Math.sin(e.drehung),a=Math.cos(e.drehung);return[e.x-i*t+a*n,e.y+r,e.z-a*t-i*n]};export{e as t};
